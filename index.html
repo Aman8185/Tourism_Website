@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Heritage India — Tourism Student Project</title>
+	<meta name="description" content="Explore India's UNESCO heritage sites and iconic cultural attractions. A modern, student-friendly showcase of Indian heritage for a school project.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="./assets/css/style.css">
+	<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 256 256'%3E%3Ccircle cx='128' cy='128' r='120' fill='%23ff7043'/%3E%3Cpath d='M128 48l56 96H72z' fill='white'/%3E%3Ccircle cx='128' cy='128' r='18' fill='%23ff7043'/%3E%3C/svg%3E">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<div class="brand">
+				<span class="brand-mark" aria-hidden="true">ॐ</span>
+				<span class="brand-text">Heritage India</span>
+			</div>
+			<nav class="nav">
+				<a href="#home">Home</a>
+				<a href="#about">About</a>
+				<a href="#attractions">Attractions</a>
+				<a href="#itinerary">Itinerary</a>
+				<a href="#map">Map</a>
+				<a href="#tips">Tips</a>
+				<a href="#contact">Contact</a>
+			</nav>
+			<div class="header-actions">
+				<button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌗</button>
+				<button id="printBtn" class="btn" title="Print PDF">🖨 Print PDF</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="home">
+		<section class="hero section">
+			<div class="container hero-inner">
+				<div class="hero-copy">
+					<h1>Explore India's Living Heritage</h1>
+					<p>From ancient temples to majestic forts and serene backwaters — discover the stories, architecture, and cultures that shaped India.</p>
+					<div class="hero-actions">
+						<a class="btn primary" href="#attractions">Browse Attractions</a>
+						<a class="btn" href="#about">Learn More</a>
+					</div>
+					<div class="hero-stats" role="list">
+						<div class="stat" role="listitem">
+							<span class="value" data-count="40">0</span>
+							<span class="label">+ UNESCO Sites</span>
+						</div>
+						<div class="stat" role="listitem">
+							<span class="value" data-count="5000">0</span>
+							<span class="label">+ Years of History</span>
+						</div>
+						<div class="stat" role="listitem">
+							<span class="value" data-count="28">0</span>
+							<span class="label">States & UTs</span>
+						</div>
+					</div>
+				</div>
+				<div class="hero-media" aria-hidden="true">
+					<div class="media-card">
+						<img src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600&auto=format&fit=crop" alt="Taj Mahal at sunrise" loading="lazy">
+						<div class="media-caption">Taj Mahal, Agra</div>
+					</div>
+					<div class="media-card">
+						<img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1600&auto=format&fit=crop" alt="Hawa Mahal in Jaipur" loading="lazy">
+						<div class="media-caption">Hawa Mahal, Jaipur</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="itinerary" class="itinerary section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Sample Itineraries</h2>
+					<p>Short plans to inspire your heritage trip. Mix and match as needed.</p>
+				</div>
+				<div class="itinerary-tabs">
+					<button class="tab active" data-itinerary-tab="2d">2-Day</button>
+					<button class="tab" data-itinerary-tab="5d">5-Day</button>
+				</div>
+				<div class="itinerary-panels">
+					<div class="itinerary-card" data-itinerary-panel="2d">
+						<h3>2-Day Golden Triangle Teaser</h3>
+						<ol>
+							<li><strong>Day 1 — Delhi:</strong> Qutub Minar, Humayun’s Tomb, India Gate evening drive.</li>
+							<li><strong>Day 2 — Agra:</strong> Sunrise at Taj Mahal, Agra Fort; return via Mathura/Vrindavan (optional).</li>
+						</ol>
+						<p><em>Tips:</em> Buy tickets online; start early for Taj; carry water and sunscreen.</p>
+					</div>
+					<div class="itinerary-card" data-itinerary-panel="5d" hidden>
+						<h3>5-Day South Heritage & Nature</h3>
+						<ol>
+							<li><strong>Day 1 — Madurai:</strong> Meenakshi Temple, local markets, evening ritual.</li>
+							<li><strong>Day 2 — Mahabalipuram:</strong> Shore Temple, Five Rathas, Arjuna’s Penance.</li>
+							<li><strong>Day 3 — Hampi:</strong> Virupaksha Temple, Stone Chariot, sunset viewpoint.</li>
+							<li><strong>Day 4 — Mysuru:</strong> Mysore Palace, Devaraja Market; try local cuisine.</li>
+							<li><strong>Day 5 — Kerala Backwaters:</strong> Houseboat cruise, village walk, kathakali show (if available).</li>
+						</ol>
+						<p><em>Tips:</em> Respect temple dress codes; plan intercity travel in advance.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="about section">
+			<div class="container">
+				<div class="section-header">
+					<h2>About this Project</h2>
+					<p>This is a school tourism project showcasing India's heritage in a clean, modern format. It highlights key attractions, helpful travel tips, and a quick overview of cultural richness across regions.</p>
+				</div>
+				<div class="about-grid">
+					<div class="about-card">
+						<h3>What is Heritage?</h3>
+						<p>Heritage includes monuments, sites, and living traditions passed down through generations — reflecting our history, art, and identity.</p>
+					</div>
+					<div class="about-card">
+						<h3>Why Visit?</h3>
+						<p>Heritage travel deepens understanding of architecture, crafts, festivals, languages, food, and the shared stories of humanity.</p>
+					</div>
+					<div class="about-card">
+						<h3>How to Use</h3>
+						<p>Browse attractions, filter by region or era, view a map, and plan a short trip with the sample itineraries.</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<section id="attractions" class="attractions section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Top Indian Heritage Attractions</h2>
+					<p>Curated highlights spanning ancient, medieval, and modern periods across India.</p>
+				</div>
+				<div class="filters">
+					<input id="searchInput" type="search" placeholder="Search attractions, cities, states..." aria-label="Search attractions">
+					<select id="regionFilter" aria-label="Filter by region">
+						<option value="">All Regions</option>
+						<option value="North">North</option>
+						<option value="South">South</option>
+						<option value="East">East</option>
+						<option value="West">West</option>
+						<option value="Central">Central</option>
+					</select>
+					<select id="eraFilter" aria-label="Filter by era">
+						<option value="">All Eras</option>
+						<option value="Ancient">Ancient</option>
+						<option value="Medieval">Medieval</option>
+						<option value="Early Modern">Early Modern</option>
+						<option value="Modern">Modern</option>
+					</select>
+				</div>
+				<div id="cardsGrid" class="cards-grid" aria-live="polite"></div>
+			</div>
+		</section>
+
+		<section id="map" class="map section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Explore on a Map</h2>
+					<p>Quick look at India’s geography. You can search place names within the map.</p>
+				</div>
+				<div class="map-embed">
+					<iframe title="OpenStreetMap India" src="https://www.openstreetmap.org/export/embed.html?bbox=66.0%2C6.0%2C99.0%2C37.0&amp;layer=mapnik" style="border:0"></iframe>
+				</div>
+			</div>
+		</section>
+
+		<section id="tips" class="tips section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Travel Tips</h2>
+					<p>Respect sites and local customs. Heritage is living history — help preserve it.</p>
+				</div>
+				<ul class="tips-list">
+					<li><strong>Best Seasons:</strong> Oct–Mar for most regions; Jul–Sep for lush monsoons in the South/West.</li>
+					<li><strong>Clothing:</strong> Modest attire for religious sites; comfortable shoes for walking.</li>
+					<li><strong>Guides:</strong> Prefer certified guides from site entrances for detailed stories.</li>
+					<li><strong>Tickets:</strong> Many monuments offer online booking — check official portals.</li>
+					<li><strong>Local Respect:</strong> Ask before photographing people; follow site-specific rules.</li>
+				</ul>
+			</div>
+		</section>
+
+		<section id="contact" class="contact section">
+			<div class="container">
+				<div class="section-header">
+					<h2>Contact</h2>
+					<p>For project feedback or suggestions, use the form below.</p>
+				</div>
+				<form id="contactForm" class="contact-form" novalidate>
+					<div class="form-row">
+						<label for="name">Name</label>
+						<input id="name" name="name" type="text" placeholder="Your name" required>
+					</div>
+					<div class="form-row">
+						<label for="email">Email</label>
+						<input id="email" name="email" type="email" placeholder="you@example.com" required>
+					</div>
+					<div class="form-row">
+						<label for="message">Message</label>
+						<textarea id="message" name="message" rows="4" placeholder="Write your message..." required></textarea>
+					</div>
+					<button class="btn primary" type="submit">Send Message</button>
+					<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container footer-inner">
+			<div class="footer-brand">Heritage India</div>
+			<div class="footer-links">
+				<a href="#home">Home</a>
+				<a href="#about">About</a>
+				<a href="#attractions">Attractions</a>
+				<a href="#map">Map</a>
+				<a href="#tips">Tips</a>
+			</div>
+			<p class="credits">Images courtesy of Unsplash photographers. Educational use only.</p>
+		</div>
+	</footer>
+
+	<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+		<div class="modal-backdrop" data-close></div>
+		<div class="modal-content">
+			<button class="modal-close" aria-label="Close" data-close>&times;</button>
+			<h3 id="modalTitle"></h3>
+			<p id="modalBody"></p>
+			<a id="modalLink" class="btn" href="#" target="_blank" rel="noopener">Learn More</a>
+		</div>
+	</div>
+
+	<script src="./assets/js/app.js"></script>
+</body>
+</html>
+
+
